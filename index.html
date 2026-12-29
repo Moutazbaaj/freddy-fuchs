@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Freddy Fuchs und seine Freunde · Mal- und Suchbücher von Moutaz Baaj</title><meta name="description" content="Entdecke Freddy Fuchs und seine Freunde. Geschichten zum Vorlesen, Ausmalen und Suchen für Kinder von 4 bis 8 Jahren. Mit kostenlosen Malvorlagen."><link rel="icon" href="assets/fuchs.svg"><link rel="stylesheet" href="style.css"><meta name="theme-color" content="#143f36">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Freddy Fuchs und seine Freunde · Moutaz Baaj">
+<meta property="og:description" content="Vier Jahreszeiten, 30 Geschichten und eine kleine Schnecke. Entdecke alle 34 Bücher und drucke kostenlose Malvorlagen aus.">
+<meta property="og:image" content="https://moutazbaaj.github.io/freddy-fuchs/assets/wald.webp">
+<meta property="og:image:alt" content="Freddy Fuchs und seine Freunde im Wald">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body><header><nav class="width" aria-label="Hauptmenü"><a class="brand" href="#start"><img alt="" src="assets/fuchs.svg" width="46"><span>Freddy Fuchs<small>und seine Freunde</small></span></a><a class="jump" href="#buecher" onclick="resetBooks()">Bücher</a><a class="jump" href="#malen">Malvorlagen</a><button class="ghost" onclick="info()">Über die Reihe</button><button id="marks" class="save"></button></nav></header>
+<main id="start"><section class="hero"><div class="width"><div class="copy"><div class="kicker">Mal- und Suchbücher · 4–8 Jahre</div><h1>Mit Freddy Fuchs<br><em>durchs Jahr</em></h1><p>Lies vor, mal mit und such die kleine Schnecke. Sie versteckt sich in jedem Bild!</p><a class="cta" href="#buecher" onclick="resetBooks()">Bücher entdecken</a></div></div></section>
+<section class="width shelf" id="buecher"><div class="shelftop"><h2 id="shelftitle">Alle Bücher</h2><div class="filters" role="group" aria-label="Bücher filtern" id="chips"></div></div><div class="books" id="books"></div><p id="empty" hidden>Hier ist noch Platz für Lieblingsbücher. Tippe auf das Herz bei einem Buch, um es hier zu merken.</p></section>
+<section id="malen"><div class="width sample"><div class="paper"><img id="sampleImg" alt="Malvorlage" loading="lazy"></div><div class="choose"><div class="kicker">Kostenlose Malvorlagen</div><h2>Stifte bereit?</h2><p>Wähle ein Abenteuer und drucke eine Seite daraus aus. Wenn du die Schnecke findest, darfst du den Stern ausmalen.</p><label for="select">Dein Abenteuer</label><select id="select"></select><a class="cta" id="download" download>Malvorlage laden (PDF)</a></div></div></section></main>
+<footer><div class="width"><span>© Moutaz Baaj</span><button class="ghost" onclick="info()">Über die Reihe</button><button class="ghost" onclick="privacy()">Über diese Vorschau</button></div></footer>
+<dialog id="detail"><button id="close" aria-label="Schließen" onclick="detail.close()">×</button><div id="body"></div></dialog>
+<script src="katalog.js"></script><script src="main.js"></script></body></html>
